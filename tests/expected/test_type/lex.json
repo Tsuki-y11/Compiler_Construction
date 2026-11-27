@@ -1,0 +1,37 @@
+[
+  {
+    "name": "texp",
+    "value": "bool",
+    "type": "texp"
+  },
+  {
+    "name": "id",
+    "value": "x",
+    "type": "unknown"
+  },
+  {
+    "name": "=",
+    "value": "",
+    "type": "NA"
+  },
+  {
+    "name": "blit",
+    "value": "true",
+    "type": "bool"
+  },
+  {
+    "name": "+",
+    "value": "",
+    "type": "NA"
+  },
+  {
+    "name": "blit",
+    "value": "false",
+    "type": "bool"
+  },
+  {
+    "name": ";",
+    "value": "",
+    "type": "NA"
+  }
+]

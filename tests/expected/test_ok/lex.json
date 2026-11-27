@@ -1,0 +1,27 @@
+[
+  {
+    "name": "texp",
+    "value": "int",
+    "type": "texp"
+  },
+  {
+    "name": "id",
+    "value": "x",
+    "type": "unknown"
+  },
+  {
+    "name": "=",
+    "value": "",
+    "type": "NA"
+  },
+  {
+    "name": "ilit",
+    "value": "1",
+    "type": "int"
+  },
+  {
+    "name": ";",
+    "value": "",
+    "type": "NA"
+  }
+]

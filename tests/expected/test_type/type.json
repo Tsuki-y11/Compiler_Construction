@@ -1,0 +1,98 @@
+{
+  "name": "P0",
+  "value": "",
+  "type": "error",
+  "children": [
+    {
+      "name": "Prog",
+      "value": "",
+      "type": "error",
+      "children": [
+        {
+          "name": "Sent",
+          "value": "",
+          "type": "error",
+          "children": [
+            {
+              "name": "texp",
+              "value": "bool",
+              "type": "texp"
+            },
+            {
+              "name": "id",
+              "value": "x",
+              "type": "error"
+            },
+            {
+              "name": "=",
+              "value": "",
+              "type": "NA"
+            },
+            {
+              "name": "E1",
+              "value": "",
+              "type": "error",
+              "children": [
+                {
+                  "name": "E2",
+                  "value": "",
+                  "type": "error",
+                  "children": [
+                    {
+                      "name": "E3",
+                      "value": "",
+                      "type": "error",
+                      "children": [
+                        {
+                          "name": "E3",
+                          "value": "",
+                          "type": "bool",
+                          "children": [
+                            {
+                              "name": "E4",
+                              "value": "",
+                              "type": "bool",
+                              "children": [
+                                {
+                                  "name": "blit",
+                                  "value": "true",
+                                  "type": "bool"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "name": "+",
+                          "value": "",
+                          "type": "NA"
+                        },
+                        {
+                          "name": "E4",
+                          "value": "",
+                          "type": "bool",
+                          "children": [
+                            {
+                              "name": "blit",
+                              "value": "false",
+                              "type": "bool"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": ";",
+              "value": "",
+              "type": "NA"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

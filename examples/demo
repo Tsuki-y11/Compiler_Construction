@@ -1,0 +1,8 @@
+int count = 0 ;
+bool active = true ;
+while ( active ) {
+    count = count + 1 ;
+    if ( count > 2 ) {
+        active = active xor true ;
+    }
+}

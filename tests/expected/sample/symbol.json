@@ -1,0 +1,12 @@
+[
+  {
+    "name": "x",
+    "value": "",
+    "type": "int"
+  },
+  {
+    "name": "flag",
+    "value": "",
+    "type": "bool"
+  }
+]

@@ -1,0 +1,12 @@
+[
+  {
+    "name": "count",
+    "value": "",
+    "type": "int"
+  },
+  {
+    "name": "active",
+    "value": "",
+    "type": "bool"
+  }
+]

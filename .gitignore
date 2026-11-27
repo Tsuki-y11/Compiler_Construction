@@ -1,0 +1,24 @@
+# Build products
+/fun
+*.exe
+*.o
+*.obj
+*.out
+/build/
+
+# Generated analyzer outputs (snapshots in tests/expected use phase-only names)
+*_lex.json
+*_parse.json
+*_type.json
+*_symbol.json
+
+# Python, editor and system files
+__pycache__/
+.venv/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local reference checks
+/reference_check/

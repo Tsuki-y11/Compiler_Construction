@@ -1,0 +1,12 @@
+bool x = true ;
+int x = 1 + 2 ;
+bool x = true + false ;
+x = 1 ;
+int x = 1 ;
+if ( x > 0 ) { x = x + 1 ; }
+int x = 0 ;
+bool flag = true ;
+while ( flag ) {
+    x = x + 1 ;
+    flag = flag xor true ;
+}

@@ -1,0 +1,17 @@
+P0 	-> Prog 
+Prog -> Prog Sent
+Prog -> Sent 
+Sent -> while ( E1 ) { Prog } 
+Sent -> if ( E1 ) { Prog }
+Sent -> texp id = E1 ;
+Sent -> id = E1 ;
+E1 	-> E1 xor E2
+E1 	-> E2 
+E2 	-> E2 > E3 
+E2 	-> E3
+E3	-> E3 + E4
+E3 	-> E4
+E4  -> id
+E4 	-> ilit
+E4 	-> blit
+E4 	-> ( E1 )

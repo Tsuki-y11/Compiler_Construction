@@ -1,0 +1,74 @@
+{
+  "name": "P0",
+  "value": "",
+  "type": "unknown",
+  "children": [
+    {
+      "name": "Prog",
+      "value": "",
+      "type": "unknown",
+      "children": [
+        {
+          "name": "Sent",
+          "value": "",
+          "type": "unknown",
+          "children": [
+            {
+              "name": "texp",
+              "value": "int",
+              "type": "texp"
+            },
+            {
+              "name": "id",
+              "value": "x",
+              "type": "unknown"
+            },
+            {
+              "name": "=",
+              "value": "",
+              "type": "NA"
+            },
+            {
+              "name": "E1",
+              "value": "",
+              "type": "unknown",
+              "children": [
+                {
+                  "name": "E2",
+                  "value": "",
+                  "type": "unknown",
+                  "children": [
+                    {
+                      "name": "E3",
+                      "value": "",
+                      "type": "unknown",
+                      "children": [
+                        {
+                          "name": "E4",
+                          "value": "",
+                          "type": "unknown",
+                          "children": [
+                            {
+                              "name": "ilit",
+                              "value": "1",
+                              "type": "int"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": ";",
+              "value": "",
+              "type": "NA"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
